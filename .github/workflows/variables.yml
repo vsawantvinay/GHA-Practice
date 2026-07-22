@@ -8,4 +8,4 @@ jobs:
     runs-on: ubuntu-slim
     steps:
       - name: Display name varibale
-        run: echo "Hello, ${{ vars.MY_NAME }}"
+        run: echo "Hello, Welcome ${{ vars.MY_NAME }}"
