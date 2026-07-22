@@ -1,0 +1,11 @@
+name:  Varaible Practice
+on:
+  push:
+    branches:
+      - main
+jobs:
+  Build:
+    runs-on: ubuntu-slim
+    steps:
+      - name: Display name varibale
+        run: echo "My name is ${{ vars.My_NAME }}"
