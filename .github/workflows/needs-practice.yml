@@ -1,0 +1,20 @@
+name: GHA Practice
+on:
+  workflow_dispatch:
+jobs:
+  Build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: First task
+        run: echo " completed first task "
+  Test:
+    runs-on: ubuntu-latest
+    needs: Build
+    steps:
+      - name: Test stage
+        run: echo "Test Stage"
+  Deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy 
+        run: echo "Deoloy stage"
