@@ -10,3 +10,6 @@ jobs:
             echo "This repo is ${{ github.repository }}"
       - name: Print all GH variables
         run: echo "${{ toJson(github) }}"
+
+      - name: print all env:
+        run: printenv
