@@ -1,0 +1,18 @@
+name: Input Demo Practice
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: select the end
+        required: true
+        type: choice
+        options:
+          - dev
+          - test
+          - prod
+jobs:
+  Build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: build
+        run: job is running on ${{ inputs.environment }}
