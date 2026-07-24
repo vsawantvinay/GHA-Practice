@@ -11,5 +11,5 @@ jobs:
       - name: Print all GH variables
         run: echo "${{ toJson(github) }}"
 
-      - name: print all env:
+      - name: print all env
         run: printenv
