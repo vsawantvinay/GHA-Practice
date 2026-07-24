@@ -1,0 +1,10 @@
+name: Practice on github context
+on: push
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Practice on GH context
+        run: |
+            echo " This is trigered by user ${{ github.actor }}"
+            echo "This repo is ${{ github.repository }}"
