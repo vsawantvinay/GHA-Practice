@@ -1,0 +1,12 @@
+name: if condition
+on:
+  push:
+    branches:
+      - main
+jobs:
+  Build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: test if condtion
+        if: github.ref_name == 'main'
+        run: echo "Hello if condigtion is good"
