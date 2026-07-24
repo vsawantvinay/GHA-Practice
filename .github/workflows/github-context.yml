@@ -8,3 +8,5 @@ jobs:
         run: |
             echo " This is trigered by user ${{ github.actor }}"
             echo "This repo is ${{ github.repository }}"
+      - name: Print all GH variables
+        run: "${{ toJson(github) }}"
